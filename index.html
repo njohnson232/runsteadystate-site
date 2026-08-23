@@ -376,6 +376,15 @@
     fill:var(--ink);stroke:#F5F3EE;stroke-width:2.4;
     vector-effect:non-scaling-stroke;
   }
+  /* The landmark rings sit mid-course, so painting them before the line
+     arrives makes the 50K look like it is drawing out of three separate
+     start points. They hold until the route finishes, then fade in. --dur is
+     the draw duration, inherited from .routemap. */
+  .routemap .cmark{opacity:0}
+  .race.drawn .routemap .cmark{
+    animation:cmarkin .55s ease forwards;animation-delay:var(--dur);
+  }
+  @keyframes cmarkin{to{opacity:1}}
   .routemap .cmark-label{
     fill:var(--stone);font-family:var(--sans);font-size:44px;letter-spacing:.02em;
     paint-order:stroke;stroke:var(--ink);stroke-width:11;stroke-linejoin:round;
@@ -658,6 +667,7 @@
     .rv{opacity:1;transform:none;transition:none}
     .routemap .rt{stroke-dasharray:none!important;stroke-dashoffset:0!important;transition:none!important}
     .routemap .rt-dot{display:none}
+    .routemap .cmark{opacity:1!important;animation:none!important}
   }
 </style>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
