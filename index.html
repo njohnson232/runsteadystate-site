@@ -4,154 +4,182 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Steady State Running Co.</title>
-<meta name="description" content="Steady State Running Co. — a trail race company in the Wasatch Range, Utah. First events next summer.">
-<style>
-@font-face{font-family:'Fraunces';src:url(assets/46dd2ac9c6.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;}
-@font-face{font-family:'Inter';src:url(assets/f11d729bb0.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;}
-  :root{
-    --ink:#0E0F0E;--stone:#E5E0D6;--offwhite:#F5F3EE;--sage:#97AC9F;
-    --deep-sage:#6E8175;--rule:rgba(229,224,214,.16);
-    --serif:"Recoleta","Fraunces",Georgia,serif;
-    --sans:"PP Neue Montreal","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
-    --soft:"SOFT" 100;
-    --pad:clamp(24px,6vw,72px);
-  }
-  *{box-sizing:border-box}
-  html,body{height:100%}
-  body{
-    margin:0;background:var(--ink);color:var(--stone);
-    font-family:var(--sans);font-size:16px;line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  .shell{
-    position:relative;min-height:100svh;
-    display:flex;flex-direction:column;justify-content:center;
-    padding:clamp(48px,9vh,96px) var(--pad);
-  }
-  /* The photograph carries the whole page, so it gets the same grade the site
-     gives its images and a veil heavy enough to keep small type readable on a
-     bright screen outdoors. */
-  .bg{
-    position:absolute;inset:0;background-image:url("assets/6d6e3f83ff.jpg");
-    background-size:cover;background-position:50% 42%;
-    filter:saturate(.72) contrast(1.03) brightness(.9);
-  }
-  .veil{
-    position:absolute;inset:0;
-    background:
-      linear-gradient(180deg,rgba(14,15,14,.62) 0%,rgba(14,15,14,.42) 42%,rgba(14,15,14,.88) 100%),
-      radial-gradient(120% 80% at 50% 50%,transparent 30%,rgba(14,15,14,.5) 100%);
-  }
-  .inner{position:relative;max-width:640px;margin:0 auto;width:100%;text-align:center}
-  .mark{width:30px;height:30px;display:block;margin:0 auto 20px}
-  h1{
-    margin:0;color:var(--offwhite);font-weight:500;
-    font-family:var(--serif);font-variation-settings:var(--soft),"wght" 500;
-    font-size:clamp(34px,6.4vw,62px);line-height:1.04;letter-spacing:-.015em;
-  }
-  .sub{
-    margin:20px auto 0;max-width:44ch;color:var(--stone);opacity:.78;
-    font-size:clamp(15px,1.7vw,17.5px);
-  }
-  .soon{
-    margin:34px 0 0;color:var(--sage);font-size:14px;letter-spacing:.02em;
-  }
-  form{
-    margin:30px auto 0;max-width:430px;
-    display:flex;gap:9px;flex-wrap:wrap;justify-content:center;
-  }
-  input[type=email]{
-    flex:1 1 230px;min-width:0;
-    background:rgba(14,15,14,.5);color:var(--offwhite);
-    border:1px solid var(--rule);border-radius:999px;
-    padding:13px 20px;font:inherit;font-size:15px;
-    -webkit-appearance:none;appearance:none;
-    transition:border-color .2s ease,background .2s ease;
-  }
-  input[type=email]::placeholder{color:var(--stone);opacity:.45}
-  input[type=email]:focus{outline:none;border-color:var(--sage);background:rgba(14,15,14,.72)}
-  button{
-    flex:0 0 auto;background:var(--sage);color:#12140F;border:0;
-    border-radius:999px;padding:13px 26px;font:inherit;font-size:15px;
-    cursor:pointer;transition:filter .2s ease,transform .2s ease;
-  }
-  button:hover{filter:brightness(1.08);transform:translateY(-1px)}
-  .hp{position:absolute;left:-9999px}
-  .msg{margin:18px 0 0;min-height:1.4em;font-size:14.5px;color:var(--sage)}
-  .msg.err{color:#D8A2A2}
-  footer{
-    position:relative;margin-top:auto;padding-top:56px;
-    display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
-    font-size:13px;color:var(--stone);opacity:.42;
-  }
-  @media(max-width:520px){footer{justify-content:center;text-align:center}}
-  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="Steady State Running Co. is a Utah trail running company. Our first events run next summer.">
 <link rel="canonical" href="https://runsteadystate.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://runsteadystate.com/">
-<meta property="og:site_name" content="Steady State Running Co.">
 <meta property="og:title" content="Steady State Running Co.">
-<meta property="og:description" content="A trail race company in the Wasatch Range, Utah. First events next summer.">
-<meta property="og:image" content="https://runsteadystate.com/assets/c4d6c3dc21.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Steady State Running Co. — Wasatch Range, Utah">
+<meta property="og:description" content="Trail running, rooted in the Wasatch. Our first events run next summer.">
+<meta property="og:image" content="https://runsteadystate.com/assets/49e9d832df.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://runsteadystate.com/assets/c4d6c3dc21.jpg">
-<meta name="theme-color" content="#0E0F0E">
+<meta name="theme-color" content="#4B3459">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Fraunces;src:url(/assets/46dd2ac9c6.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/f11d729bb0.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{--purple:#7C5C92;--deep:#4B3459;--yellow:#F0B93A;--ink:#191B15;--cream:#F6F2E8;--pale:#FFFDF7;--serif:Fraunces,Georgia,serif;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;--pad:clamp(20px,5vw,64px);--h:clamp(96px,12vw,185px)}
+@media(max-width:759px){:root{--h:112px}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-variation-settings:"SOFT" 100;font-weight:500;margin:0;letter-spacing:-.014em;text-wrap:balance}
+.wrap{max-width:1400px;margin:0 auto}
+section{padding:clamp(64px,10vh,124px) var(--pad);scroll-margin-top:56px}
+header{position:fixed;inset:0 0 auto;z-index:9;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px var(--pad);transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(255,255,255,.96);box-shadow:0 1px 0 rgba(25,27,21,.1)}
+.wm{display:flex;align-items:center;gap:9px;font:500 20px var(--serif);font-variation-settings:"SOFT" 100;text-decoration:none;white-space:nowrap}
+.wm svg{width:19px;height:19px}
+nav{display:flex;align-items:center;gap:clamp(4px,1.6vw,20px)}
+nav a{font-size:15px;font-weight:500;text-decoration:none;padding:10px 6px}
+nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 30px;border:0;border-radius:99px;background:var(--yellow);color:#241B2B;font:600 16px var(--sans);text-decoration:none;cursor:pointer;transition:filter .2s,transform .2s}
+.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn:disabled{opacity:.6;cursor:default;transform:none}
+nav .btn{min-height:42px;padding:0 20px;font-size:15px}
+:focus-visible{outline:3px solid var(--purple);outline-offset:3px}
+.block :focus-visible{outline-color:var(--pale)}
+.hero{position:relative;min-height:100svh;background:#F3F6FC;overflow:hidden}
+.hero i{position:absolute;inset:0;background:url(/assets/371dd387bd.jpg) 62% 0/cover}
+.hero i::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.55) 22%,rgba(255,255,255,0) 42%)}
+@media(min-width:641px){.hero i{top:clamp(80px,8vw,150px);-webkit-mask-image:linear-gradient(transparent,#000 150px);mask-image:linear-gradient(transparent,#000 150px)}}
+.hero div{position:relative;padding:clamp(88px,7vw,118px) var(--pad) 0;max-width:calc(1400px + 2*var(--pad));margin:0 auto}
+.hero h1{font-size:clamp(52px,6.2vw,100px);line-height:1.04;color:#14160F}
+.hero h1 span{display:block}
+.hero p{margin:clamp(10px,1vw,16px) 0 0;font:600 clamp(23px,2.7vw,42px)/1.15 var(--serif);font-variation-settings:"SOFT" 100;letter-spacing:-.01em;color:#14160F;text-wrap:balance}
+@media(max-width:640px){.hero i{background-size:auto max(138%,1100px)}}
+.block{position:relative;background:var(--purple);color:var(--pale)}
+.edge{position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:var(--h);pointer-events:none}
+.edge svg{display:block;width:100%;height:100%}.edge path{fill:var(--purple)}
+footer .edge path{fill:var(--deep)}
+#notify{scroll-margin-top:88px;padding-top:clamp(20px,3vw,44px);overflow:visible}
+.slide{max-width:1400px;margin:0 auto}
+.slide h2{font-size:clamp(30px,10.4vw,168px);line-height:1.04;letter-spacing:-.025em}
+.slide span{display:block;width:max-content;white-space:nowrap;will-change:transform}
+.two{display:grid;gap:clamp(28px,5vw,80px);align-items:center}
+@media(min-width:900px){.two{grid-template-columns:1fr 1fr}}
+#notify .two{margin-top:clamp(24px,3.5vw,56px)}
+#notify p{margin:0;font-size:clamp(18px,1.6vw,22px);max-width:36ch}
+.sign label{display:block;font-weight:600;margin-bottom:9px}
+.sign .row{display:flex;gap:10px;flex-wrap:wrap}
+.sign input{flex:1 1 240px;min-width:0}
+input,select,textarea{width:100%;min-height:50px;padding:12px 16px;border:1.5px solid #8d8a94;border-radius:12px;background:#fff;color:var(--ink);font:400 16px/1.5 var(--sans)}
+.sign input{border-radius:99px;padding-inline:22px;border-color:#fff}
+textarea{display:block;resize:vertical}
+select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%234B3459' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center;padding-right:42px}
+.note{margin:14px 0 0!important;font-size:15px!important;max-width:none!important}.note:empty{display:none}
+.bad input,.bad textarea{border-color:#B3261E}
+em.err{display:none;font-style:normal;font-size:15px;margin-top:8px}.bad em.err{display:block}
+form.done>*:not(.note){display:none}form.done .note{font:500 clamp(24px,2.4vw,34px)/1.25 var(--serif)!important;margin:0!important}
+.lead{font:400 clamp(27px,3.3vw,46px)/1.2 var(--serif);font-variation-settings:"SOFT" 100;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2.t{font-size:clamp(34px,4vw,56px);line-height:1.08;margin-bottom:22px}
+.two p.b{margin:0 0 16px;max-width:56ch}
+.photo{aspect-ratio:4/3;background:url(/assets/3941f1c10e.jpg) center 45%/cover;border-radius:26px}
+.cream{background:var(--cream)}
+.two.top{align-items:start}
+.mail{color:var(--deep);font-weight:600;text-underline-offset:4px}
+#cform{background:#fff;border-radius:26px;padding:clamp(24px,3vw,44px)}
+.fld{margin-bottom:20px}.fld label{display:block;font-weight:600;font-size:15px;margin-bottom:7px}.fld em.err{color:#B3261E}#cform .note.no{color:#B3261E}
+.sea{height:clamp(420px,72vh,760px);background:url(/assets/649ed8a950.jpg) center 45%/cover}
+footer{background:var(--deep)!important;padding:clamp(14px,2vw,30px) var(--pad) 34px}
+footer h2{font-size:clamp(46px,7.4vw,118px);line-height:1.02}footer h2 span{display:block}
+.fb{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;margin-top:clamp(28px,4vw,56px);padding-top:18px;border-top:1px solid rgba(255,253,247,.25);font-size:15px}
+@media(max-width:560px){nav a:not(.btn){display:none}.wm{font-size:18px}.sign .btn{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<div class="shell">
-  <div class="bg"></div>
-  <div class="veil"></div>
+<header id="hdr"><a class="wm" href="#top"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"> <path d="M12 2.5 L15.6 10.2 L13.8 10.2 L18.4 17.2 L13.2 17.2 L13.2 21.5 L10.8 21.5 L10.8 17.2 L5.6 17.2 L10.2 10.2 L8.4 10.2 Z" fill="#97AC9F" stroke="none"/> </svg>Steady State</a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#contact">Contact</a><a class="btn" href="#notify">Notify me</a></nav></header>
+<main id="top">
+<div class="hero"><i></i><div><h1><span>Steady State</span> <span>Running Co.</span></h1><p>Trail running, rooted in the Wasatch.</p></div></div>
 
-  <div class="inner">
-    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" class="mark"><path d="M12 2.5 L15.6 10.2 L13.8 10.2 L18.4 17.2 L13.2 17.2 L13.2 21.5 L10.8 21.5 L10.8 17.2 L5.6 17.2 L10.2 10.2 L8.4 10.2 Z" fill="#97AC9F"/></svg>
-    <h1>Steady&nbsp;State<br>Running&nbsp;Co.</h1>
-    <p class="sub">A trail race company in the Wasatch Range, Utah. Our first
-       events run next summer.</p>
-    <p class="soon">Registration opens soon.</p>
-
-    <form name="notify" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="f">
+<section class="block" id="notify"><div class="edge"></div>
+  <div class="slide"><h2><span>Our first races</span> <span>run next summer</span></h2></div>
+  <div class="wrap two">
+    <p>We're putting together our first trail races now. Leave your email and you'll hear first when the details are out and registration opens.</p>
+    <form class="sign" id="nform" name="notify" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
       <input type="hidden" name="form-name" value="notify">
-      <p class="hp"><label>Leave this empty: <input name="bot-field"></label></p>
-      <label class="hp" for="em">Email address</label>
-      <input id="em" type="email" name="email" placeholder="Email address" required autocomplete="email">
-      <button type="submit">Notify me</button>
+      <p hidden><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="fld1"><label for="n-email">Email address</label>
+      <div class="row"><input id="n-email" name="email" type="email" autocomplete="email" required maxlength="200" aria-describedby="n-err"><button class="btn" type="submit">Notify me</button></div><em class="err" id="n-err"></em></div>
+      <p class="note" role="status" aria-live="polite"></p>
     </form>
-    <p class="msg" id="msg" role="status" aria-live="polite"></p>
   </div>
+</section>
 
-  <footer>
-    <span>&copy; 2026 Steady State Running Co.</span>
-    <span>Wasatch Range &middot; Utah</span>
-  </footer>
+<section id="about"><div class="wrap two">
+  <div><p class="lead">Steady State Running is a Utah-based trail running company built around a simple idea: the best days on the trails are the ones we share.</p></div>
+  <div class="photo" role="img" aria-label="Aspen trunks framing a snowy Wasatch peak"></div>
 </div>
+<div class="wrap two top" style="margin-top:clamp(48px,7vw,100px)">
+  <div><h2 class="t">About</h2>
+    <p class="b">Steady State Running was founded in Utah by Nathan Johnson, a trail runner with a love for the Wasatch and the community that comes with spending time in the mountains.</p>
+    <p class="b">Running doesn't have to be about chasing a finish time or proving something to anyone. Sometimes it's about a long day outside, taking on something difficult, finding a rhythm and sharing the experience with people who feel the same way.</p></div>
+  <div><h2 class="t">Good stewards of the trails</h2>
+    <p class="b">We believe organizing an event on public trails comes with responsibility. We're committed to working with land managers, minimizing our impact on shared trails, and leaving our courses clean after every race.</p></div>
+</div></section>
 
+<section class="cream" id="contact"><div class="wrap two top">
+  <div><h2 class="t">Contact us</h2>
+    <p class="b">Whether you want to volunteer, are interested in partnering with us, or just want to say hello, we'd love to hear from you.</p>
+    <p class="b"><b>Nathan Johnson</b><br>Founder and Race Director<br><a class="mail" href="mailto:nathan@runsteadystate.com">nathan@runsteadystate.com</a></p></div>
+  <form id="cform" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+    <input type="hidden" name="form-name" value="contact">
+    <p hidden><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <div class="fld"><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name" required maxlength="100"><em class="err"></em></div>
+    <div class="fld"><label for="c-email">Email address</label><input id="c-email" name="email" type="email" autocomplete="email" required maxlength="200"><em class="err"></em></div>
+    <div class="fld"><label for="c-topic">What can we help with?</label><select id="c-topic" name="topic"><option>Volunteering</option><option>Partnerships</option><option>Race questions</option><option>Other</option></select></div>
+    <div class="fld"><label for="c-msg">Message</label><textarea id="c-msg" name="message" rows="5" required maxlength="4000"></textarea><em class="err"></em></div>
+    <button class="btn" type="submit">Send message</button>
+    <p class="note" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+<div class="sea" role="img" aria-label="Wildflower meadow and spruce below the Wasatch peaks"></div>
+</main>
+<footer class="block"><div class="edge"></div><div class="wrap"><h2><span>Steady State</span> <span>Running Co.</span></h2>
+<div class="fb"><span>&copy; <span id="yr">2026</span> Steady State Running Co.</span><a href="mailto:nathan@runsteadystate.com">nathan@runsteadystate.com</a><span>Wasatch Range &middot; Utah</span></div></div></footer>
 <script>
-  /* Post in the background so the reader stays on the page. Netlify's form
-     handler reads form-name out of the body, so this needs no endpoint of its
-     own. If fetch is unavailable or the post fails, the form is left to submit
-     normally rather than swallowing the address. */
-  var f = document.getElementById('f'), msg = document.getElementById('msg');
-  if (window.fetch) f.addEventListener('submit', function(e){
-    e.preventDefault();
-    var data = new URLSearchParams(new FormData(f)).toString();
-    msg.className = 'msg';
-    msg.textContent = 'Sending…';
-    fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:data})
-      .then(function(r){
-        if (!r.ok) throw new Error(r.status);
-        f.style.display = 'none';
-        msg.textContent = "You're on the list. We'll be in touch when entries open.";
-      })
-      .catch(function(){
-        msg.className = 'msg err';
-        msg.textContent = 'That didn\'t go through — please try again.';
-      });
+(function(){
+  var REDUCED=matchMedia('(prefers-reduced-motion:reduce)').matches,$=function(s){return [].slice.call(document.querySelectorAll(s))};
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  /* the hill line on top of each colour block swells up when it comes into view */
+  var q=[1.00,0.96,0.91,0.86,0.80,0.73,0.66,0.59,0.53,0.47,0.38,0.33,0.37,0.41,0.48,0.59,0.68,0.75,0.72,0.65,0.59,0.54,0.46,0.39,0.43,0.53,0.62,0.70,0.80,0.84,0.76,0.67,0.59,0.49,0.42,0.33,0.24,0.17,0.06,0.02,0.04,0.06,0.03,0.01,0.00,0.00,0.05,0.15,0.22,0.19,0.10,0.01,0.00,0.01,0.02,0.05,0.06,0.02,0.03,0.08,0.09,0.14,0.20,0.27,0.33,0.40,0.48,0.54,0.60,0.68,0.75,0.81,0.87,0.92,0.97],n=q.length-1;
+  var edges=$('.edge').map(function(el){
+    el.innerHTML='<svg viewBox="0 0 1000 101" preserveAspectRatio="none" aria-hidden="true"><path/></svg>';
+    var p=el.querySelector('path'),o={el:el};
+    o.draw=function(k){var d='M0 101';for(var i=0;i<=n;i++){var t=Math.max(0,Math.min(1,(k*1.45-i/n)/.45)),u=t-1,r=1+2.1*u*u*u+1.1*u*u;d+='L'+(i/n*1000).toFixed(1)+' '+(100-(98-q[i]*92)*r).toFixed(1)}p.setAttribute('d',d+'L1000 101Z')};
+    o.draw(REDUCED?1:0);o.done=REDUCED;return o;
   });
+  var hdr=document.getElementById('hdr'),slide=document.querySelector('.slide'),lines=$('.slide span');
+  function look(){
+    hdr.classList.toggle('solid',scrollY>40);
+    edges.forEach(function(o){if(o.done)return;var r=o.el.getBoundingClientRect();if(r.top+r.height*.4<innerHeight){o.done=true;var t0=0;requestAnimationFrame(function f(t){t0=t0||t;var k=Math.min(1,(t-t0)/1900);o.draw(k);if(k<1)requestAnimationFrame(f)})}});
+    /* the two lines glide in from the right and are at rest, whole, well before mid screen */
+    var k=Math.max(0,Math.min(1,(innerHeight-slide.getBoundingClientRect().top)/(innerHeight*.45))),room=slide.offsetWidth;
+    lines.forEach(function(l,i){l.style.transform=REDUCED?'':'translateX('+(Math.max(0,room-l.offsetWidth)*(1-k)*(i?1:.45)).toFixed(1)+'px)'});
+  }
+  addEventListener('scroll',look,{passive:true});addEventListener("resize",look);look();if(document.fonts)document.fonts.ready.then(look);
+  /* forms: collected by the host on runsteadystate.com, and nowhere else */
+  var live=/(^|\.)runsteadystate\.com$/.test(location.hostname);
+  function wire(id,ok,msgs){
+    var f=document.getElementById(id),note=f.querySelector('.note'),btn=f.querySelector('button'),need=[].slice.call(f.querySelectorAll('[required]'));
+    function say(t,no){note.textContent=t;note.classList.toggle('no',!!no)}
+    function check(el){var v=el.value.trim(),m='';if(!v)m=msgs[el.name];else if(el.type==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))m='Check the email address. It should look like name@example.com.';
+      var b=el.closest('.fld,.fld1');b.classList.toggle('bad',!!m);b.querySelector('.err').textContent=m;el.setAttribute('aria-invalid',!!m);return !m}
+    need.forEach(function(el){el.addEventListener('input',function(){if(el.closest('.bad'))check(el)})});
+    f.addEventListener('submit',function(e){e.preventDefault();
+      var bad=need.filter(function(el){return !check(el)});if(bad.length){bad[0].focus();return}
+      if(!live){say('This is a preview, so nothing was sent.',true);return}
+      btn.disabled=true;say('Sending\u2026');
+      fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
+       .then(function(r){if(!r.ok)throw r.status;f.reset();f.classList.add('done');say(ok)})
+       .catch(function(){btn.disabled=false;say('That didn\u2019t send. Try again, or email nathan@runsteadystate.com.',true)});
+    });
+  }
+  wire('nform','You\u2019re on the list. See you out there.',{email:'Enter your email address.'});
+  wire('cform','Thank you. Your message is on its way.',{name:'Enter your name.',email:'Enter your email address.',message:'Write a message.'});
+})();
 </script>
 </body>
 </html>
